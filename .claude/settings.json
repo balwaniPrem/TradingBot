@@ -1,0 +1,23 @@
+{
+  "theme": "light",
+  "permissions": {
+    "allow": [
+      "mcp__robinhood-trading",
+      "WebSearch",
+      "WebFetch",
+      "Edit(//**)",
+      "Write(//**)",
+      "Read(//**)",
+      "Bash",
+      "CronCreate",
+      "CronDelete",
+      "CronList",
+      "TaskCreate",
+      "TaskUpdate",
+      "TaskGet",
+      "TaskList",
+      "TaskOutput",
+      "TaskStop"
+    ]
+  }
+}

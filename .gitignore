@@ -1,0 +1,22 @@
+# ─── PERSONAL / LOCAL-ONLY — never commit ───────────────────────────
+# Your account number, capital, and any secrets live here.
+config.local.md
+
+# Live trading journals (your real fills, P&L, balances, positions).
+# Each user keeps their own; seed them from the *.template.md files.
+trade-log.md
+watchboard.md
+
+# Local memory index (may reference your account number / state).
+MEMORY.md
+
+# Local Claude Code overrides / any machine-specific secrets.
+.claude/settings.local.json
+
+# Session runtime state (pid, session id, locks) — machine-specific.
+.claude/scheduled_tasks.lock
+*.lock
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
