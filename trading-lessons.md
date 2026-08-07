@@ -115,3 +115,22 @@ Seeing RDDT +8.7% after the fact and buying it is just flaw 2a again (late entry
 
 **One-line takeaway:** rank by tradeable trend quality + entry availability, not raw day-% — the highest-% names are usually the most extended, and hunting only them makes us pass all day while clean catchable trends (TSLA: a smooth $323→$331 grind off a VWAP hold) run without us.
 
+---
+
+## Lesson 6 — High-conviction entries cluster EARLY; grade a midday continuation as LOWER conviction — miss the A+, wait for the next A+, don't take the B leftover
+**Earned:** 2026-08-07 (user feedback), TSLA round-trip (−$0.64) — the direct sequel to L5.
+
+**What happened:** TSLA's A+ entry was the morning VWAP-pullback-HOLD at ~$323 (10:10) — non-extended (+0.9% then), maximum move ahead, on the opening structure. We MISSED it (the L5 fixation on extended top-% leaders). By the time we'd encoded L5 and drilled TSLA (11:20–11:38), the only entry left was a midday breakout-CONTINUATION at $332.30 — AFTER the name had already run $322→$333.73 (+3.5%) on light day-RVOL (~0.5x). We took it (defined stop, R:R 1.8, partial size — a legitimately *structured* trade), it failed to follow through, and stopped out −$0.64.
+
+**The insight (user):** Chasing never works well. The midday continuation was a form of reaching — the high-conviction, move-still-ahead setup was the MORNING VWAP-hold; the midday breakout was the lower-conviction leftover after most of the intraday range was spent. Hunt and EXECUTE the early high-conviction setups; do NOT compensate for missing one by taking a late continuation in the same name just to participate.
+
+**Honest nuance (do NOT over-correct):** The STOP worked perfectly — instant, defined, tiny loss. That is risk management SUCCEEDING, not the lesson. And this does NOT revert L4 (confirmed early continuations on strong-trend days stay valid) or L5 (still drill modest movers). The refinement is CONVICTION-GRADING the entry by how early/non-extended it is — not refusing to trade. One stop-out is also partly variance; the point is the entry was B-grade, not that structured trades are bad.
+
+**The rule going forward:**
+1. **High-conviction entries cluster EARLY** — the opening-range hold, the first VWAP-pullback-reclaim, the fresh breakout off the morning base. That's where move-left is greatest and R:R richest. Be READY and drill clean candidates hardest in the first ~30–90 min (where L5's "drill the modest movers" pays most).
+2. **Grade a midday continuation as LOWER conviction than a morning entry in the same name.** Once a name has run most of its intraday range (roughly >2.5–3% off the open) and/or is on light day-RVOL, a breakout-continuation is B-grade — smaller move left, compressed R:R. Require genuinely non-extended + volume-backed; else SIZE DOWN hard or PASS.
+3. **Miss the A+ entry → wait for the NEXT A+ setup. Do NOT take the B-grade leftover in the same name to "participate."** Missing a setup costs nothing; a forced B-entry costs real money. The next clean setup (another name, or a genuine re-base) is worth more than the tail of a move you already missed.
+4. **"Capture the upside" (L5) = catch the clean EARLY setups — not take late continuations.** The mandate's aggression is about being READY and DECISIVE on A+ entries, not lowering the entry bar as the day ages.
+
+**One-line takeaway:** the edge is the early, non-extended, move-still-ahead entry — miss it and you wait for the next one; the midday continuation after a spent move is a chase in a nicer suit, and chasing never works well.
+
