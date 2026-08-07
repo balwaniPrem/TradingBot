@@ -96,3 +96,22 @@ Seeing RDDT +8.7% after the fact and buying it is just flaw 2a again (late entry
 
 **One-line takeaway:** cash is correct on light-volume fades (7/20), but on a >2x-volume gap that HOLDS (7/21), waiting for a perfect pullback = missing a confirmed move — take the early continuation with a tight stop and partial size.
 
+---
+
+## Lesson 5 — Rank on TREND QUALITY + entry availability, not raw day-%; the highest-% names are usually the most extended
+**Earned:** 2026-08-07 (user feedback), TSLA.
+
+**What happened:** Broad risk-on grind-up day (QQQ +0.9%, SMH +1.4%, SPY +0.6%, all steadily green). Our scan ranked by raw day-% first, so the top slots were PLTR +9.5%, RDDT +7.9%, the +6% software earnings-gappers — every one EXTENDED and/or chopping at HOD, un-buyable by our own extension guard (L2a). We correctly passed them cycle after cycle — and sat cash all morning. Meanwhile **TSLA, ranked ~11th at "only" +3.3%, was quietly the cleanest TREND on the board:** gapped +0.9%, ran to +2.8%, pulled back to VWAP (~$323) by 10:10 and HELD (higher-low), then made a steady orderly higher-high/higher-low grind $323→$331 over the next hour. It offered a textbook non-extended VWAP-pullback entry at ~$323–324 that we never drilled into — because it wasn't a top-% name.
+
+**Root cause:** We conflate "highest day-%" with "best setup." Raw relative-strength ranking structurally surfaces the names that have ALREADY moved most (hence most extended); the extension guard then correctly vetoes them — so we stare at un-buyable leaders and pass all day. A lower-% name in a clean, early, orderly uptrend WITH an actual entry is a BETTER trade than a +9% name chopping at HOD, but our process buried it at rank 11 and never inspected its structure.
+
+**Honest caveat (so the fix is right, not just agreeable):** TSLA's grind ran on ~0.47x RVOL (below average), so by L2e's letter it wasn't "confirmed" — and that dismissal is exactly the second half of the flaw. On a BROAD risk-on grind-up tape, an orderly multi-bar higher-low trend on average/light volume reflects a LACK of sellers (no distribution), not a lack of demand — it is tradeable. Light volume is a red flag for a vertical SPIKE (L2e) or a RED-name reversal (L3), NOT for a calm, persistent, low-volatility uptrend on a green tape. Distinguish the two.
+
+**The rule going forward:**
+1. **Score TREND QUALITY + ENTRY AVAILABILITY as a PRIMARY factor, not a tiebreaker.** Among the day's green names, rank a *smooth orderly higher-low uptrend with a non-extended entry (VWAP pullback / early-stage)* ABOVE a *higher-% but extended/choppy-at-HOD leader.* The question is not "who's up most?" but "who's in the cleanest tradeable trend with the move still AHEAD of it?"
+2. **Each cycle, actively drill into 1–2 modest movers (+2–4%) in ORDERLY trends — not just the +6–10% leaders.** A name quietly making higher-lows all morning is a candidate even at rank 8–12 on raw %. Inspect its structure; don't dismiss it for low rank.
+3. **On a broad risk-on grind-up day, RELAX the volume gate for a clean orderly trend.** Don't demand >1.5x RVOL for a multi-bar higher-low uptrend when SPY/QQQ/SMH are all green and rising; average/light volume + steady higher-lows = no distribution = fine. Keep the strict volume gate for VERTICAL spikes (L2e) and RED-name reversals (L3). Partial size (~$100) manages the lighter-confirmation risk.
+4. **The VWAP-pullback-hold on a leader is the highest-quality entry (mandate) — hunt it actively, regardless of the name's %-rank.** TSLA printed exactly that at 10:10 and we missed it because we were anchored on the extended top-% names. When ANY watch-name pulls to VWAP and holds a higher-low on a supportive tape, inspect it immediately.
+
+**One-line takeaway:** rank by tradeable trend quality + entry availability, not raw day-% — the highest-% names are usually the most extended, and hunting only them makes us pass all day while clean catchable trends (TSLA: a smooth $323→$331 grind off a VWAP hold) run without us.
+
